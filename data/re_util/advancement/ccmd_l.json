@@ -3,15 +3,13 @@
     "fb": {
       "trigger": "minecraft:player_hurt_entity",
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
+        "entity": {
+            "type": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
               "nbt": "{Tags:[\"re_util_ccmd\"]}"
             }
           }
-        ]
       }
     }
   },

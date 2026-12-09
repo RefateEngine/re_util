@@ -1,6 +1,8 @@
 {
   "pack": {
     "description": "Refate Utility by kabochaxa",
+    "min_format": 121,
+    "max_format": 121,
     "pack_format": 121
   }
 }

@@ -8,6 +8,10 @@ data modify storage re_util: out set value []
 scoreboard players operation #re_util_int2bar_value re_util *= #100 const
 scoreboard players operation #re_util_int2bar_value re_util /= #re_util_int2bar_max re_util
 
+# 0〜100 に収める (value が max を超えたときや負のときに、バーが100個からずれないように)
+execute if score #re_util_int2bar_value re_util matches 101.. run scoreboard players set #re_util_int2bar_value re_util 100
+execute if score #re_util_int2bar_value re_util matches ..-1 run scoreboard players set #re_util_int2bar_value re_util 0
+
 # 100 - value で残りの%が出る
 scoreboard players set #re_util_int2bar_max re_util 100
 scoreboard players operation #re_util_int2bar_max re_util -= #re_util_int2bar_value re_util

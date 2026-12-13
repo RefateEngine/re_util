@@ -7,7 +7,7 @@ Refate Utility
 execute if data storage re_util tickCTRL{2:true} run say "2tick毎に実行されるよ" 
 ```
 対応tick  
-2,10,20,100,200  
+2,4,10,20,100,200  
 
 また、以下のように処理を分散させることができます。 
 ```
